@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <!-- 对于 Hello World，开启 AOT 可以大幅缩短启动时间，
+         但为了展示普通 .NET 应用的基准，此处暂不开启 PublishAot -->
+  </PropertyGroup>
+</Project>

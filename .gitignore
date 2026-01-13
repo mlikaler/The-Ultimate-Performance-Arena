@@ -1,0 +1,10 @@
+.env
+
+.pass
+
+bin
+obj
+
+results
+
+.tmp
